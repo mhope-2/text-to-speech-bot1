@@ -10,7 +10,7 @@ django-on-heroku==1.1.2
 gTTS==2.5.4
 gunicorn==27.0.1
 html5lib==1.1
-idna==3.20
+idna==3.21
 mp3play==0.1.15
 playsound3==3.3.2
 psycopg2-binary==2.9.13
